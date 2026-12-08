@@ -80,7 +80,7 @@ img {
     display: block;
     width: 0%;
     height: 100%;
-    background: linear-gradient(90deg, var(--purple), var(--purple-light), var(--green));
+    background: linear-gradient(90deg, var(--purple-light), var(--purple), #2e1065);
     transition: width 0.1s ease-out;
 }
 
