@@ -1,4 +1,4 @@
-/* ================= FONTES ================= */
+/*  Fontes  */
 @font-face {
     font-family: 'MinecraftRegular';
     src: url('./assets/fonts/MinecraftRegular.otf') format('opentype'),
@@ -17,7 +17,7 @@
     font-display: swap;
 }
 
-/* ================= VARIÁVEIS ================= */
+/*  Variáveis  */
 :root {
     --bg: #0f0e13;
     --surface: #18161d;
@@ -65,7 +65,7 @@ img {
     max-width: 100%;
 }
 
-/* ================= BARRA DE PROGRESSO ================= */
+/*  Barra de Progresso  */
 .scroll-progress {
     position: fixed;
     top: 0;
@@ -84,7 +84,7 @@ img {
     transition: width 0.1s ease-out;
 }
 
-/* ================= HEADER ================= */
+/*  Header  */
 .site-header {
     position: sticky;
     top: 0;
@@ -223,7 +223,7 @@ img {
     display: none;
 }
 
-/* ================= HERO ================= */
+/* Seção Inicial */
 .hero {
     position: relative;
     min-height: 520px;
@@ -472,7 +472,7 @@ img {
     box-shadow: 0 6px 20px rgba(116, 69, 173, 0.3);
 }
 
-/* ================= SEÇÃO DE CONTEÚDO ================= */
+/*  Seção com o Conteúdo do Site  */
 .content-section {
     width: min(1120px, calc(100% - 48px));
     margin: 0 auto;
@@ -497,7 +497,7 @@ img {
     color: var(--purple-light);
 }
 
-/* ================= PROJETOS ================= */
+/*  Seção de Projetos  */
 .projects-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
@@ -677,7 +677,7 @@ img {
     transform: scale(1.06);
 }
 
-/* Corpo do Card de Ferramenta */
+/* Corpo do Card das Ferramentas do MC Verse */
 .tool-card-body {
     display: flex;
     flex-direction: column;
@@ -731,27 +731,7 @@ img {
     color: #fff;
 }
 
-.project-button {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 10px;
-    margin-top: auto;
-    padding: 13px 18px;
-    border: 1px solid #8e69b6;
-    border-radius: 10px;
-    background: #70459e;
-    color: white;
-    font-size: 14px;
-    transition: 0.2s ease;
-}
-
-.project-button:hover {
-    background: #8255b4;
-    transform: translateY(-2px);
-}
-
-/* ================= PORTFÓLIO (THUMBNAILS) ================= */
+/*  Portfólio(Thumbnails) */
 .portfolio-section {
     padding-top: 56px;
     padding-bottom: 96px;
@@ -812,7 +792,7 @@ img {
     opacity: 1;
 }
 
-/* ================= FOOTER ================= */
+/* Footer */
 .site-footer {
     display: grid;
     justify-items: center;
@@ -832,7 +812,7 @@ img {
     font-size: 12px;
 }
 
-/* ================= LIGHTBOX ================= */
+/* Efeito de Iluminação nas Caixas */
 .lightbox {
     position: fixed;
     width: min(1100px, calc(100% - 34px));
@@ -876,7 +856,7 @@ img {
     background: #70459e;
 }
 
-/* ================= ANIMAÇÃO REVEAL ================= */
+/*  Animação de Entrada  */
 .js-ready .reveal {
     opacity: 0;
     transform: translateY(16px);
@@ -888,7 +868,7 @@ img {
     transform: translateY(0);
 }
 
-/* ================= RESPONSIVIDADE ================= */
+/*  Adaptação da Tela  */
 @media (max-width: 900px) {
     .thumbnails-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
