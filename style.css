@@ -130,8 +130,8 @@ img {
 }
 
 .gem-img {
-    width: 20px;      
-    height: 20px;
+    width: 32px;      
+    height: 32px;
     object-fit: contain;
     vertical-align: middle;
 }
@@ -236,6 +236,14 @@ img {
     border-bottom: 1px solid #241f2c;
 }
 
+.hero-sky {
+    position: absolute;
+    z-index: 0;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+}
+
 .hero::before {
     position: absolute;
     z-index: -1;
@@ -249,10 +257,17 @@ img {
 
 .hero-sky {
     position: absolute;
-    z-index: -1;
+    z-index: 0;
     inset: 0;
     overflow: hidden;
     pointer-events: none;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    width: min(900px, 100%);
+    text-align: center;
 }
 
 .moon {
@@ -306,19 +321,19 @@ img {
 .cloud-one { 
     top: 30%; 
     left: 12%; 
-    animation: floatCloud 14s ease-in-out infinite;
+    animation: floatCloud 20s ease-in-out infinite;
 }
 .cloud-two { 
     top: 21%; 
     right: 28%; 
     transform: scale(0.75); 
-    animation: floatCloud 18s ease-in-out infinite reverse;
+    animation: floatCloud 20s ease-in-out infinite reverse;
 }
 .cloud-three { 
     right: 9%; 
     bottom: 24%; 
     transform: scale(1.1); 
-    animation: floatCloud 12s ease-in-out infinite;
+    animation: floatCloud 20s ease-in-out infinite;
 }
 
 @keyframes twinkleStar {
@@ -339,11 +354,6 @@ img {
 .star-three { top: 15%; left: 51%; animation: twinkleStar 2.5s ease-in-out infinite 0.5s; }
 .star-four { bottom: 24%; left: 20%; animation: twinkleStar 5s ease-in-out infinite 2s; }
 .star-five { right: 39%; bottom: 18%; animation: twinkleStar 3.5s ease-in-out infinite 1.5s; }
-
-.hero-content {
-    width: min(900px, 100%);
-    text-align: center;
-}
 
 .hero-avatar-wrap {
     position: relative;
@@ -591,25 +601,53 @@ img {
     letter-spacing: 0.5px;
 }
 
-.project-status {
+.project-status-dev {
     display: inline-flex;
     align-items: center;
     gap: 7px;
     padding: 5px 10px;
-    border: 1px solid rgba(57, 217, 138, 0.25);
+    border: 1px solid rgba(217, 57, 57, 0.25);
     border-radius: 999px;
-    background: rgba(57, 217, 138, 0.08);
-    color: #83e8b4;
+    background: rgba(217, 57, 57, 0.08);
+    color: #e88383;
     font-size: 12px;
 }
 
-.status-dot {
+.status-dev {
     display: inline-block;
     width: 8px;
     height: 8px;
     border-radius: 50%;
-    background: var(--green);
-    box-shadow: 0 0 8px rgba(57, 217, 138, 0.6);
+    background: red;
+    box-shadow: 0 0 8px rgba(217, 57, 57, 0.6);
+}
+
+.project-status-complete {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 5px 10px;
+    border: 1px solid rgba(142, 217, 57, 0.25);
+    border-radius: 999px;
+    background: rgba(84, 217, 57, 0.08);
+    color: #94e883;
+    font-size: 12px;
+}
+
+.status-complete {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: rgb(0, 255, 34);
+    box-shadow: 0 0 8px rgba(57, 217, 65, 0.6);
+}
+
+.status-tool {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
 }
 
 .project-label {
@@ -658,16 +696,19 @@ img {
 
 .tool-card-cover {
     position: relative;
-    height: 150px;
-    display: grid;
-    place-items: center;
+    min-height: 150px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
     padding: 16px;
     border-bottom: 1px solid #2d2736;
 }
 
 .tool-card-cover img {
     max-width: 100%;
-    max-height: 120px;
+    max-height: 105px;
     object-fit: contain;
     filter: drop-shadow(0 8px 16px rgba(0, 0, 0, 0.5));
     transition: transform 0.3s ease;
@@ -812,7 +853,7 @@ img {
     font-size: 12px;
 }
 
-/* Efeito de Iluminação nas Caixas */
+/* Efeito de Iluminação nos Cards */
 .lightbox {
     position: fixed;
     width: min(1100px, calc(100% - 34px));
