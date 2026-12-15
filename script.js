@@ -25,7 +25,7 @@
   window.addEventListener("scroll", updateScrollProgress, { passive: true });
   window.addEventListener("resize", updateScrollProgress);
 
-  // Animação interativa com o mouse no título NIKIZIN
+  // Animação interativa com o mouse no título "Nikizin"
   const heroSection = document.getElementById("inicio");
   const heroTitle = document.getElementById("hero-title");
 
@@ -76,7 +76,7 @@
     });
   }
 
-  // Animação de entrada (Reveal) e Link ativo na navegação
+  // Animação de entrada e Link ativo na navegação
   if ("IntersectionObserver" in window) {
     const revealObserver = new IntersectionObserver((entries, observer) => {
       entries.forEach((entry) => {
